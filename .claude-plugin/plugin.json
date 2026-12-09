@@ -8,6 +8,16 @@
     "url": "https://abency.com"
   },
   "homepage": "https://abency.com",
+  "repository": "https://github.com/gginerb/abency-claude-plugin",
   "license": "MIT",
-  "keywords": ["marketing", "agency", "social-media", "seo", "google-ads", "meta-ads", "wordpress", "reporting"]
+  "keywords": [
+    "marketing",
+    "agency",
+    "social-media",
+    "seo",
+    "google-ads",
+    "meta-ads",
+    "wordpress",
+    "reporting"
+  ]
 }
