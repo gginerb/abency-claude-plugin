@@ -1,19 +1,13 @@
 {
   "name": "abency",
   "displayName": "Abency",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your marketing agency from Claude: schedule social posts, report on social, SEO, Google Ads and Meta Ads, review local SEO, and draft WordPress and Brevo content for every brand you manage, through the Abency MCP connector.",
   "author": {
     "name": "Additiu Marketing Digital, S.L.",
-    "email": "info@abency.com",
     "url": "https://abency.com"
   },
   "homepage": "https://abency.com",
-  "repository": "https://github.com/gginerb/abency-claude-plugin",
-  "documentationUrl": "https://abency.com/en/connect",
-  "supportUrl": "https://abency.com/en/contact",
-  "privacyPolicyUrl": "https://abency.com/en/privacy-policy",
-  "termsOfServiceUrl": "https://abency.com/en/terms-of-service",
   "license": "MIT",
   "keywords": [
     "marketing",

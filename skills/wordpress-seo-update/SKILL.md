@@ -23,4 +23,4 @@ Abency never changes a published page directly. Edits to published content becom
 ## Rules
 
 - Call the Abency tools one at a time.
-- Do not change the slug or URL of published content. It breaks links and rankings.
+- Do not change the slug or address of published content. It breaks links and rankings.

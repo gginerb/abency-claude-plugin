@@ -15,7 +15,7 @@ Follow these steps to create a post in a brand's Abency publishing calendar.
    - the images or videos, in order;
    - the post type when it matters (feed post, Reel, story);
    - the date and time, as `scheduled_at` in ISO 8601 with a time zone, for example `2026-05-10T10:00:00+02:00`. Without `scheduled_at` the post is only a draft and is never published.
-5. **Upload the media.** Call `get_media_upload_url` once, with the array of all file names. Upload each file to its URL over HTTP, for example `curl -sf -F "file=@NAME" "UPLOAD_URL"`, and keep each returned `media_path`. Never send images as base64 inside a tool call. If you cannot upload files from this environment, ask the user to add the images in the Abency composer instead.
+5. **Upload the media.** Call `get_media_upload_url` once, with the array of all file names. Send each file to the one-time upload link that the tool returns for it, as a multipart form upload with the file in a field named `file`, and keep each returned `media_path`. Never send images as base64 inside a tool call. If you cannot upload files from this environment, ask the user to add the images in the Abency composer instead.
 6. **Show a summary and get a yes.** Publishing is public. Before you create the post, show the brand, accounts, caption, media and time, and wait for the user to confirm.
 7. **Create the post.** Call `create_post` with `connection_ids`, the caption, `scheduled_at` and the media:
    - one image or video: `media_path` is that path;

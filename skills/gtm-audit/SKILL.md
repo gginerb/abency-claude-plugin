@@ -1,6 +1,6 @@
 ---
 name: gtm-audit
-description: Use when the user wants to audit or check a brand's Google Tag Manager container, tracking setup, GA4 tags, ad pixels or consent mode, with Abency.
+description: Use when the user wants to audit or check a brand's Google Tag Manager container, tracking, GA4 tags, ad pixels or consent mode, with Abency.
 ---
 
 # Google Tag Manager audit with Abency
