@@ -1,3 +1,5 @@
+## 1.0.3
+- Publish skill: no sample timestamp and no encoding names in the text.
 ## 1.0.2
 - Publish skill: media step now defers to the Abency media tool, with no transfer details.
 ## 1.0.1
