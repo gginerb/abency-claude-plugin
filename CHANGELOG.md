@@ -1,3 +1,5 @@
+## 1.0.4
+- Publish skill: network names left to the connections list; plainer wording.
 ## 1.0.3
 - Publish skill: no sample timestamp and no encoding names in the text.
 ## 1.0.2
